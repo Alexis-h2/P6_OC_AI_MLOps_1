@@ -190,3 +190,7 @@ cython_debug/
 *.zip
 /Fichiers fournis OC
 catboost_info/
+
+Dossiers spécifiques à ce projet
+data/raw/
+data/processed/
