@@ -1,0 +1,38 @@
+[project]
+name = "p6-oc-ai-mlops-1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Alexis-h2", email = "alexuniverio@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "imbalanced-learn>=0.14.2",
+    "lightgbm>=4.7.0",
+    "matplotlib>=3.11.2",
+    "missingno>=0.5.2",
+    "mlflow>=3.19.0",
+    "numpy>=2.6.0",
+    "optuna>=5.1.0",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+    "requests>=2.34.2",
+    "scikit-learn>=1.10.0",
+    "seaborn>=0.13.2",
+    "shap>=0.54.1",
+    "xgboost>=3.5.0",
+]
+
+[project.scripts]
+p6-oc-ai-mlops-1 = "p6_oc_ai_mlops_1:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "ruff>=0.17.8",
+]
